@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const horoscope =
-  "Capricorn: Saturn audits your TODOs this week — the 'fix later' you buried in 2023 comes due, and Later has finally sent you the calendar invite.";
+  "Gemini: a mysterious benefactor will close your oldest ticket this week. It is the customer — they quietly moved to your competitor.";
 
 // The gate takes 1 to 159 characters of UTF-8 text, not only white space.
 // Count code points the way the scorer counts characters, and refuse to
